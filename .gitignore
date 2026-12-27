@@ -1,0 +1,10 @@
+# Secrets and local race state never belong in the repository.
+*.key
+*.pem
+.env
+agent-secret.json
+state/
+__pycache__/
+*.pyc
+output/
+.DS_Store
